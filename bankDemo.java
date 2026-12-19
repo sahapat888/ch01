@@ -8,4 +8,4 @@ public class bankDemo {
         account2.displayInfo();
         account3.displayInfo();
     }
-}
+} 
